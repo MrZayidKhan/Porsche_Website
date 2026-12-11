@@ -8,4 +8,11 @@ My first static website and my first project on GitHub. I built this Porsche-the
 
 Download or clone this repository and open [`index.html`](index.html) in a browser. The page uses [`styles.css`](styles.css) and requires no build tools. Keep the media and font folders alongside the HTML and CSS.
 
-Built by **Mohammed Zayid Khan** as a personal frontend practice project.
+## Project team
+
+| Team Member | Contribution |
+| :--- | :--- |
+| **Mohammed Hassaan** |  |
+| **Mohammad Muneeb** | |
+| **Mohammad Umair Z** | Debugging and testing |
+| **Mohammed Zayid Khan** | |
